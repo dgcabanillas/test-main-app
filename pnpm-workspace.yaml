@@ -1,0 +1,3 @@
+onlyBuiltDependencies:
+  - "@indigitalxp/ui-components"
+  - "@indigitalxp/core-minicart"
